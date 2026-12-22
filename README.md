@@ -1,18 +1,15 @@
 <div align="center">
   <a href="https://betsy1227.github.io/">
     <picture>
-      <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="./mono/wide-dark.svg">
-      <source media="(min-width: 1024px)" srcset="./mono/wide-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="./mono/moon-dark.svg">
-      <img src="./mono/moon-light.svg" width="100%" alt="Betsy Hwang · 月光下打盹的小白猫，点击进入我的个人网站">
+      <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="./mono/compact-dark.svg">
+      <source media="(min-width: 1024px)" srcset="./mono/compact-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./mono/intro-dark.svg">
+      <img src="./mono/intro-light.svg" width="100%" alt="Betsy Hwang · Hi, I’m Betsy. I make AI tools for everyday work. 我是黄小曼，一名 AI 产品经理。点击小白猫进入我的个人网站。">
     </picture>
   </a>
-  <p><em>Hi, I’m Betsy. I make AI tools for everyday work.</em><br>我是黄小曼，一名 AI 产品经理。</p>
 </div>
 
-我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？一次生成四张图，只坏了一张，能不能只重做那一张？
-
-这些小问题，是我做产品的起点。
+我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？<br>一次生成四张图，只坏了一张，能不能只重做那一张？这些小问题，是我做产品的起点。
 
 ### ✦ 随便逛逛
 
