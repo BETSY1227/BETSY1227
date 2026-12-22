@@ -1,6 +1,8 @@
 <div align="center">
   <a href="https://betsy1227.github.io/">
     <picture>
+      <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="./mono/wide-dark.svg">
+      <source media="(min-width: 1024px)" srcset="./mono/wide-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./mono/moon-dark.svg">
       <img src="./mono/moon-light.svg" width="100%" alt="Betsy Hwang · 月光下打盹的小白猫，点击进入我的个人网站">
     </picture>
@@ -17,13 +19,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://betsy1227.github.io/frame-product-agent/"><img src="./mono/frame.svg" width="100%" alt="打开 FRAME 商品图工作台"></a><br>
+      <a href="https://betsy1227.github.io/frame-product-agent/"><picture><source media="(min-width: 1024px)" srcset="./mono/wide-frame.svg"><img src="./mono/frame.svg" width="100%" alt="打开 FRAME 商品图工作台"></picture></a><br>
       <strong>FRAME · 商品图 Agent</strong><br>
       给同一件商品，换几个拍摄场景。<br>
       <a href="https://betsy1227.github.io/frame-product-agent/"><img src="./mono/visit.svg" width="65" alt="试试构图"></a> <a href="https://github.com/BETSY1227/frame-product-agent"><img src="./mono/code.svg" width="78" alt="GitHub 仓库"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://betsy1227.github.io/xianyoushu-proposal/"><img src="./mono/fresh.svg" width="100%" alt="翻开鲜有数的七页交互提案"></a><br>
+      <a href="https://betsy1227.github.io/xianyoushu-proposal/"><picture><source media="(min-width: 1024px)" srcset="./mono/wide-fresh.svg"><img src="./mono/fresh.svg" width="100%" alt="翻开鲜有数的七页交互提案"></picture></a><br>
       <strong>鲜有数</strong><br>
       打开冰箱，看看哪样食材该先吃。<br>
       <a href="https://betsy1227.github.io/xianyoushu-proposal/"><img src="./mono/visit.svg" width="65" alt="翻看提案"></a> <a href="https://github.com/BETSY1227/xianyoushu-proposal"><img src="./mono/code.svg" width="78" alt="GitHub 仓库"></a>
@@ -31,13 +33,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://betsy1227.github.io/yunfan-work-demo/"><img src="./mono/work.svg" width="100%" alt="体验云帆 Work 的十个部门视角"></a><br>
+      <a href="https://betsy1227.github.io/yunfan-work-demo/"><picture><source media="(min-width: 1024px)" srcset="./mono/wide-work.svg"><img src="./mono/work.svg" width="100%" alt="体验云帆 Work 的十个部门视角"></picture></a><br>
       <strong>云帆 Work 3.0</strong><br>
       从销售切到财务，看看工作台怎么变。<br>
       <a href="https://betsy1227.github.io/yunfan-work-demo/"><img src="./mono/visit.svg" width="65" alt="体验工作台"></a> <a href="https://github.com/BETSY1227/yunfan-work-demo"><img src="./mono/code.svg" width="78" alt="GitHub 仓库"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://betsy1227.github.io/"><img src="./mono/home.svg" width="100%" alt="进入像素个人网站"></a><br>
+      <a href="https://betsy1227.github.io/"><picture><source media="(min-width: 1024px)" srcset="./mono/wide-home.svg"><img src="./mono/home.svg" width="100%" alt="进入像素个人网站"></picture></a><br>
       <strong>Betsy 的像素桌面</strong><br>
       开着小机器人，找找我的作品和文章。<br>
       <a href="https://betsy1227.github.io/"><img src="./mono/visit.svg" width="65" alt="进入网站"></a> <a href="https://github.com/BETSY1227/betsy1227.github.io"><img src="./mono/code.svg" width="78" alt="GitHub 仓库"></a>
