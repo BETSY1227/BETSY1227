@@ -11,7 +11,7 @@
 .zz{animation:nap 4s ease-in-out infinite}
 }
 </style>
-<g transform="translate(-168 7.72) scale(.46)"> <g stroke="#444" stroke-width="3.4">
+<g transform="translate(-196 7.72) scale(.46)"> <g stroke="#444" stroke-width="3.4">
   <g class="tail"><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#444" stroke-width="19"/><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#ffffff" stroke-width="12"/></g>
   <path d="M603 114C630 23 730 12 764 75Q790 121 740 118L611 118Z" fill="#ffffff"/>
   <path d="M651 116Q721 110 762 76Q785 119 738 116Z" stroke="none" fill="#dfdfdf"/>

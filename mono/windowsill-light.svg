@@ -26,7 +26,7 @@
 <path transform="translate(639 32) scale(0.32)" class="star" style="animation-delay:-0.4s" d="M-2-10h4v6h2v2h6v4H4v2H2v6h-4V4h-2V2h-6v-4h6v-2h2Z" fill="#2c2c2c"/>
 <path transform="translate(733 20) scale(0.22)" class="star" style="animation-delay:-2s" d="M-2-10h4v6h2v2h6v4H4v2H2v6h-4V4h-2V2h-6v-4h6v-2h2Z" fill="#121212"/>
 <g transform="translate(214 -143) scale(.5)"> <g transform="translate(566 348) rotate(-26) scale(0.82)" fill="#494949"><path d="M-5 1h10v3h3v7H-8V4h3zM-12-5h4v5h-4zm6-6h4v6h-4zm8 0h4v6H2zm6 6h4v5H8z"/></g><g transform="translate(611 331) rotate(18) scale(0.78)" fill="#494949"><path d="M-5 1h10v3h3v7H-8V4h3zM-12-5h4v5h-4zm6-6h4v6h-4zm8 0h4v6H2zm6 6h4v5H8z"/></g> <g transform="translate(688 349) rotate(-15)" stroke="#494949" stroke-width="2.4"><path d="M-27 0Q-10-23 12 0L26-12V12L12 0Q-10 23-27 0Z" fill="#ececec"/><circle cx="-14" cy="-2" r="1.6" fill="#121212"/></g></g>
-<g transform="translate(616 -54)"><g transform="translate(-168 7.72) scale(.46)"> <g stroke="#444" stroke-width="3.4">
+<g transform="translate(616 -54)"><g transform="translate(-196 7.72) scale(.46)"> <g stroke="#444" stroke-width="3.4">
   <g class="tail"><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#444" stroke-width="19"/><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#ffffff" stroke-width="12"/></g>
   <path d="M603 114C630 23 730 12 764 75Q790 121 740 118L611 118Z" fill="#ffffff"/>
   <path d="M651 116Q721 110 762 76Q785 119 738 116Z" stroke="none" fill="#dfdfdf"/>
