@@ -1,6 +1,8 @@
 <div align="center">
   <a href="https://betsy1227.github.io/">
     <picture>
+      <source media="(min-width: 1280px) and (prefers-color-scheme: dark)" srcset="./mono/desktop-name-dark.svg">
+      <source media="(min-width: 1280px)" srcset="./mono/desktop-name-light.svg">
       <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="./mono/compact-dark.svg">
       <source media="(min-width: 1024px)" srcset="./mono/compact-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./mono/intro-dark.svg">
@@ -9,7 +11,7 @@
   </a>
 </div>
 
-我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？<br>一次生成四张图，只坏了一张，能不能只重做那一张？这些小问题，是我做产品的起点。
+<picture><source media="(min-width: 1280px)" srcset="./mono/desktop-rest.svg"><img align="right" alt=""></picture>我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？<br>一次生成四张图，只坏了一张，能不能只重做那一张？这些小问题，是我做产品的起点。<picture><source media="(min-width: 1280px)" srcset="./mono/desktop-rule.svg"><img align="top" alt=""></picture>
 
 ### ✦ 随便逛逛
 

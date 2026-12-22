@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 70" width="230" height="70" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes breathe{50%{transform:translateY(-3px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+@keyframes nap{0%{opacity:0;transform:translate(4px,8px)}35%,60%{opacity:1}100%{opacity:0;transform:translate(-13px,-12px)}}
+@media(prefers-reduced-motion:no-preference){
+.star{animation:blink 3.1s ease-in-out infinite}
+.sleep{animation:breathe 4s ease-in-out infinite}
+.tail{transform-origin:765px 104px;animation:sway 4s ease-in-out infinite}
+.zz{animation:nap 4s ease-in-out infinite}
+}
+</style>
+<path d="M0 49H228" stroke="#777" stroke-width="1.5"/><g transform="translate(-168 -5.28) scale(.46)"> <g stroke="#444" stroke-width="3.4">
+  <g class="tail"><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#444" stroke-width="19"/><path d="M748 102Q805 111 827 86C852 56 804 43 807 69" stroke="#ffffff" stroke-width="12"/></g>
+  <path d="M603 114C630 23 730 12 764 75Q790 121 740 118L611 118Z" fill="#ffffff"/>
+  <path d="M651 116Q721 110 762 76Q785 119 738 116Z" stroke="none" fill="#dfdfdf"/>
+  <path d="M695 111Q720 94 735 117M636 115Q648 110 660 118"/>
+  <path fill="white" d="M542 108q-11 41 6 41 14 0 15-28m35 0q1 29 16 28 16-2 6-42"/>
+  <path d="M546 147v-6m7 5v-5m56 5v-5m7 6v-6" stroke-width="2"/>
+  <g transform="translate(582 88) rotate(-5)"><g class="sleep"><path d="M-46-8Q-53-24-50-44Q-49-54-41-50L-23-37Q-1-43 22-37L40-51Q49-56 50-45Q53-25 46-8C58 23 29 36 0 36S-57 25-46-8Z" fill="#ffffff"/>
+<path d="M-44-42l15 11-13 8Zm87 0-15 11 13 8Z" stroke="none" fill="#bfbfbf"/>
+<path d="M-42 13Q-21 33 19 27Q39 24 47 8Q46 34 0 34Q-34 33-42 13" fill="#e5e5e5" stroke="none"/>
+<path d="M-31 1q7 8 15 0m31 0q8 8 16 0M-5 9h10l-5 4Z M0 13q-2 6-8 3m8-3q2 6 8 3M-41 8l-18-3m18 10-15 3m98-10 17-3m-17 10 15 3" stroke-width="3"/>
+<path d="M-32 13h7m50 0h7" stroke="#bababa" stroke-width="5"/></g></g>
+ </g>
+ <g stroke="#888" stroke-width="4"><path class="zz" d="M493 67h12l-12 12h12"/><path class="zz" style="animation-delay:-1.65s" d="M454 39h17l-17 17h17"/></g></g>
+</svg>
