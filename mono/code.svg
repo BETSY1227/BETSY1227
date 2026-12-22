@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28">
+ <rect x=".5" y=".5" width="85" height="27" rx="7" fill="#181818" stroke="#777777"/>
+ <g fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 10 8 14l4 4m7-8 4 4-4 4m-5 2 3-12"/></g>
+ <text x="31" y="18.5" font-family="monospace" font-size="12.5" font-weight="bold" fill="white">GitHub</text>
+</svg>

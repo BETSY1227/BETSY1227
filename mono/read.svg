@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="28" viewBox="0 0 70 28">
+ <rect x=".5" y=".5" width="69" height="27" rx="7" fill="#181818" stroke="#777777"/>
+ <g fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M10 19 21 8M11 8h10v10"/></g>
+ <text x="31" y="18.5" font-family="monospace" font-size="12.5" font-weight="bold" fill="white">READ</text>
+</svg>
