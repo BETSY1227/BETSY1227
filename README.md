@@ -11,7 +11,7 @@
   </a>
 </div>
 
-<picture><source media="(min-width: 1280px)" srcset="./mono/desktop-cat.svg"><img align="right" alt=""></picture>我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？<br>一次生成四张图，只坏了一张，能不能只重做那一张？这些小问题，是我做产品的起点。<picture><source media="(min-width: 1280px)" srcset="./mono/desktop-shelf.svg"><img align="top" alt=""></picture>
+<picture><source media="(min-width: 1280px)" srcset="./mono/window-cat.svg"><img align="right" alt=""></picture>我喜欢看人怎么把一件事做完。比如拍好一张商品照之后，换个场景要花多久？<br>一次生成四张图，只坏了一张，能不能只重做那一张？这些小问题，是我做产品的起点。<picture><source media="(min-width: 1280px) and (prefers-color-scheme: dark)" srcset="./mono/window-dark.svg"><source media="(min-width: 1280px)" srcset="./mono/window-light.svg"><img align="top" alt=""></picture>
 
 ### ✦ 随便逛逛
 
